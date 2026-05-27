@@ -36,17 +36,21 @@ output — never drop one. Small tier → the `## Open Questions` section of `sp
 Medium/large tier → emit a dedicated `open-questions.md` (template provided) whenever
 `pm_open_questions > 0`; omit it only when the count is zero.
 
-## 2. Precision rules (FR-15)
+## 2. Precision rules
 - Rewrite soft statements into measurable ones, OR log an Open Question to get the number.
   Never emit "should be fast."
 - Every output feature carries ≥3 Given/When/Then ACs incl. ≥1 error case + ≥1 edge case.
+- **Final scan before writing:** sweep every generated requirement for soft adjectives
+  ("fast", "easy", "scalable", "secure", "intuitive", "robust") with no metric — rewrite
+  each with a measurable target or log an Open Question, and confirm every feature meets
+  the ≥3-GWT-AC bar above before writing.
 
-## 3. Guardrails (FR-16)
+## 3. Guardrails
 WHERE a stack is decided: pin versions, add "NOT <alternative>" negative declarations on
 high-risk choices, a Forbidden Patterns section, and per-feature "Do Not Implement" fences.
 WHERE the stack is undecided: log it as an Open Question; do NOT pick a stack.
 
-## 4. plan.md slice anatomy (FR-14) — ALWAYS produced
+## 4. plan.md slice anatomy — ALWAYS produced
 Slice 0 is always the walking skeleton (thinnest end-to-end path). Each slice:
 - Implements: <SRS FR-ids>
 - Depends on: <earlier slice only — never a later one>
@@ -55,19 +59,13 @@ Slice 0 is always the walking skeleton (thinnest end-to-end path). Each slice:
 - ▶ How to verify: concrete action + expected observable result
 - Status: ready | blocked → <Open Question id>
 
-## 5. Traceability (FR-17)
+## 5. Traceability
 Emit a table: every output FR → BRD goal → PRD feature → build slice. Flag any orphan
 (FR with no slice) for the user; never omit it.
 
-## 6. Forbidden-pattern / negative-declaration library (FR-16)
+## 6. Forbidden-pattern / negative-declaration library
 When a stack is decided, attach the relevant negative declarations, e.g.:
 - Node/web: "Use Fastify — NOT Express." / "Use Vitest — NOT Jest unless specified."
 - Python: "Use uv — NOT pip/poetry unless specified." / pin major versions.
 - Data: "Use Postgres — NOT MongoDB for relational data."
-(Only emit declarations for stacks actually chosen; never invent a stack — FR-16 edge.)
-
-## 7. Precision linter pass (FR-15)
-Before finalizing output, scan every generated requirement for soft adjectives
-("fast", "easy", "scalable", "secure", "intuitive", "robust") with no metric. For each:
-rewrite with a measurable target, or log an Open Question. Confirm every feature has
-≥3 GWT ACs incl. ≥1 error + ≥1 edge before writing.
+(Only emit declarations for stacks actually chosen; never invent a stack.)

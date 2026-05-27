@@ -28,7 +28,7 @@ the user. Never ask the user to self-classify cold.
   fintech/billing: tag `saas` (and `automation` if there are scheduled triggers like
   payment reminders). "Handles money" alone never implies `ecommerce`.
 
-## Fuzzy threshold (route to MVP-shaping — FR-6)
+## Fuzzy threshold (route to MVP-shaping)
 Route to `broad-early-stage` MVP-shaping when NO type's signals clearly dominate:
 zero strong signals, OR the top two candidates are within one signal of each other AND
 neither exceeds two signals.

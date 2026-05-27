@@ -16,4 +16,4 @@ made irrelevant by an earlier answer. Cap independent batched sub-questions at 3
 6. **Constraints.** "Any hard constraints — platform, budget, timeline, compliance?"
    Options offered + free-text.
 7. **Definition of done.** "How will you know v1 is good enough to ship?" Free-text.
-8. **Product name.** "What's it called?" Free-text (no forced options — FR-8 edge case).
+8. **Product name.** "What's it called?" Free-text (no forced options).
