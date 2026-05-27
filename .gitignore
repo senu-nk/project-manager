@@ -1,0 +1,12 @@
+# Build-time material — kept locally, not published
+docs/
+research/
+
+# Local Claude Code settings
+.claude/
+
+# Editor / vault state (Obsidian)
+.obsidian/
+
+# Orchestration scratch (sidekick board + state)
+.sidekick/

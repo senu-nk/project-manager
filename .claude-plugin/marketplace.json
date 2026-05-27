@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-marketplace.json",
+  "name": "project-manager-marketplace",
+  "description": "Marketplace for the Project Manager spec-driven planning skill.",
+  "owner": {
+    "name": "senu-nk",
+    "email": "senu.nk.98@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "project-manager",
+      "source": "./",
+      "displayName": "Project Manager",
+      "description": "Interview-driven skill that turns an idea into a developer-ready spec plus a vertical-slice build plan.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": [
+        "spec-driven-development",
+        "requirements",
+        "planning"
+      ]
+    }
+  ]
+}
