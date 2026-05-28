@@ -30,6 +30,10 @@ Skills have no unit tests — verify behavior by running it:
 3. Confirm the observable behavior: which questions it asks, and that Phase 5 writes the
    expected files to `docs/specs/` with valid traceability and a `plan.md`.
 
+## Reporting issues
+
+Open an issue at https://github.com/senu-nk/project-manager/issues — include the phase the skill was in, the input that triggered it, and what you expected vs. what happened.
+
 ## Pull requests
 
 - Keep changes focused; explain the "why" in the description.

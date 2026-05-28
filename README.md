@@ -18,12 +18,10 @@ Every output carries Given/When/Then acceptance criteria, a traceability table, 
 ### As a plugin (recommended)
 
 ```
-/plugin marketplace add <your-username>/<repo>
+/plugin marketplace add senu-nk/project-manager
 /plugin install project-manager@project-manager-marketplace
 /reload-plugins
 ```
-
-> Replace `<your-username>/<repo>` with this repository's GitHub path once published.
 
 ### As a drop-in skill (no marketplace)
 
