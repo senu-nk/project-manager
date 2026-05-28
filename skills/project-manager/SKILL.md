@@ -67,9 +67,9 @@ Steps:
 Exit condition: all mandatory fields captured-or-logged, and the reflect-back confirmed.
 
 ## Phase 1 — Classification (infer → confirm)
-1. `Read` `references/classification-signals.md` (and nothing else this phase — NFR-1).
+1. `Read` `references/classification-signals.md` (and nothing else this phase).
 2. Infer the most likely type tag(s) from the vision brief. Form a one-line rationale.
-   - **Fuzzy check (FR-6):** if no type's signals clearly dominate (per the fuzzy
+   - **Fuzzy check:** if no type's signals clearly dominate (per the fuzzy
      threshold in classification-signals.md), DO NOT assert a type. Instead `Read`
      `references/question-banks/broad-early-stage.md` and run MVP-shaping first, then
      re-attempt inference with the sharpened brief. If still unclassifiable, tag
@@ -98,7 +98,7 @@ Exit condition: every relevant universal dimension is answered-or-logged and con
 
 ## Phase 3 — Type-specific deep-dive
 1. For each confirmed tag in `pm_type_tags`, `Read` ONLY `references/question-banks/<tag>.md`.
-   Never load banks for unconfirmed types (NFR-1).
+   Never load banks for unconfirmed types.
 2. If multiple tags, load each bank and de-duplicate overlapping questions (ask once).
    Treat the Phase 2 universal answers as already-known: never re-ask a bank question
    that restates a universal dimension (integrations, data, personas, scope) — skip it.
